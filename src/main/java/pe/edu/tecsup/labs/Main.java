@@ -1,4 +1,4 @@
-package com.tecsup.labs;
+package pe.edu.tecsup.labs;
 
 public class Main {
 
